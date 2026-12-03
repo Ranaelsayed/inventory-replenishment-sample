@@ -1,0 +1,11 @@
+sku,description,category,on_hand,lead_time_days,avg_weekly,demand_sd,safety_stock,reorder_point,available,weeks_cover,order_qty,flag
+SKU-1004,Adhesive dressings box/100,Wound care,96.0,28.0,112.25,20.8,85.27,534.27,-44.0,-0.39,804,oversold
+SKU-1006,Reusable blood pressure cuff,Equipment,64.0,45.0,9.42,1.61,5.21,65.74,58.0,6.16,27,order now
+SKU-1007,Fingertip pulse oximeter,Equipment,12.0,45.0,9.5,1.12,4.68,65.75,32.0,3.37,53,order now
+SKU-1001,Nitrile exam gloves box/100,Consumables,840.0,21.0,93.0,14.77,42.21,321.21,720.0,7.74,0,ok
+SKU-1002,Nitrile exam gloves box/200,Consumables,180.0,21.0,75.17,13.33,38.11,263.61,600.0,7.98,0,ok
+SKU-1003,Sterile gauze pads 4x4 box/50,Wound care,1240.0,28.0,201.08,31.71,130.01,934.35,940.0,4.67,400,ok
+SKU-1005,Single-use tourniquet box/25,Emergency,320.0,35.0,41.33,6.18,22.81,229.48,480.0,11.61,0,ok
+SKU-1008,Examination table paper roll,Consumables,2600.0,21.0,145.5,33.55,74.38,510.88,2600.0,17.87,0,overstock
+SKU-1009,Disposable face mask box/50,Consumables,430.0,21.0,61.33,8.13,23.23,207.23,350.0,5.71,0,ok
+SKU-1010,Specimen swab box/100,Diagnostics,150.0,30.0,0.0,0.0,0.0,0.0,150.0,inf,0,no demand
