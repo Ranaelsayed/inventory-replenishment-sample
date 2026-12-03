@@ -1,0 +1,9 @@
+supplier_id,region,unit_cost_index,lead_time_days,fill_rate_pct,defect_rate_pct,payment_terms_days,response_hours
+SUP-01,Asia,100,32,96.5,0.8,30,6
+SUP-02,Asia,104,24,98.9,0.4,45,4
+SUP-03,Europe,118,18,99.2,0.2,30,12
+SUP-04,Middle East,96,45,91.4,1.6,15,24
+SUP-05,North America,126,12,97.8,0.6,30,8
+SUP-06,Asia,92,52,88.2,2.4,0,36
+SUP-07,Europe,112,21,95.1,1.1,60,10
+SUP-08,Middle East,102,38,93.7,1.9,30,18
