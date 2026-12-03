@@ -1,0 +1,11 @@
+sku,description,category,lead_time_days,on_hand,on_order,reserved,pack_size,service_level
+SKU-1001,Nitrile exam gloves box/100,Consumables,21,840,0,120,24,0.95
+SKU-1002,Nitrile exam gloves box/200,Consumables,21,180,480,60,12,0.95
+SKU-1003,Sterile gauze pads 4x4 box/50,Wound care,28,1240,0,300,40,0.98
+SKU-1004,Adhesive dressings box/100,Wound care,28,96,0,140,12,0.98
+SKU-1005,Single-use tourniquet box/25,Emergency,35,320,200,40,25,0.95
+SKU-1006,Reusable blood pressure cuff,Equipment,45,64,0,6,1,0.90
+SKU-1007,Fingertip pulse oximeter,Equipment,45,12,24,4,1,0.95
+SKU-1008,Examination table paper roll,Consumables,21,2600,0,0,12,0.90
+SKU-1009,Disposable face mask box/50,Consumables,21,430,0,80,20,0.95
+SKU-1010,Specimen swab box/100,Diagnostics,30,150,0,0,10,0.98
